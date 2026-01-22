@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Commerce Store</title>
+</head>
+<body>
+    <header>
+        <h2>E-Commerce Store</h2>
+        <nav aria-label="main navigation">
+            <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#products">Products</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Sophisticatted & Accessible <br>
+        E-Commerce Product Display</h1>
+
+            <section aria-label="Product filters">
+                <aside>
+                <form>
+                    <fieldset>
+                        <legend>Filters</legend>
+                    <fieldset>
+                        <legend>Category</legend>
+                            <label>
+                                <input type="checkbox"> Electronics<br>
+                                <input type="checkbox"> Books
+                            </label> </fieldset>
+                        
+                    <fieldset>
+                        <legend>Price Range</legend>
+                        <label>
+                                <input type="checkbox"> Under $50<br>
+                                <input type="checkbox"> Over $50
+                            </label> </fieldset>
+                    <fieldset>
+                            <legend>Brand</legend>
+                           <label>
+                                <input type="checkbox"> Brand A<br>
+                                <input type="checkbox"> Brand B<br>
+                                <input type="checkbox"> Brand C
+                            </label> </fieldset>
+                            </fieldset>
+                            </form>
+                            </aside>
+            </section>
+
+        <section  aria-label="Product list">
+            <article itemscope itemtype="https://schema.org/Product">
+                <figure>
+                    <img src="pics/1.png" alt="นาฬิกาปลุกดิจิทัล" itemprop="image" width="200">
+                    <figcaption>นาฬิกาปลุกดิจิทัล</figcaption>
+                </figure>
+
+                <h3 itemprop="name">Oria 180° นาฬิกาปลุกดิจิทัล</h3>
+                <p itemprop="description">นาฬิกาดิจิตอลมีความสว่าง 4 ระดับ (สูง - กลาง - ต่ำ - ปิด) 【ปรับความสว่าง & โหมดกลางคืน】นาฬิกาดิจิตอลมีความสว่าง 4 ระดับ (สูง - ปานกลาง - ต่ำ - ปิด) เพียงแค่กดปุ่มเลื่อนเพื่อปรับตามต้องการปกป้องดวงตาของคุณอย่างมีประสิทธิภาพ ในโหมดกลางคืนนาฬิกาข้างเตียงจะเข้าสู่ที่แสงน้อยโดยอัตโนมัติ</p>
+                <p itemprop="offers" itemscope itemtype="https://schema.org/Offer">
+                    <span itemprop="priceCurrency" content="THB">฿</span>
+                    <span itemprop="price">300</span>
+                </p>
+                <button aria-label="Add Oria digital alarm clock to cart">เพิ่มลงตระกร้า</button>
+                <div itemprop="aggregateRating" itemscope itemtype="https://schema.org/AggregateRating"
+                    aria-label="Product rating">
+                        <span itemprop="ratingValue">4.5</span> stars
+                        (<span itemprop="reviewCount">42</span> reviews)
+                </div>
+            </article>
+        </section>
+    </main>
+</body>
+</html>
